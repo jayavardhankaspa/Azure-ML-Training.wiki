@@ -44,8 +44,7 @@ The following image depicts data science and its multiple disciplines:
 
 ![Here is a GIF! that highlights various fields of data science and inter-relates it with the timeline of business applications:](https://365datascience.com/wp-content/uploads/Euler-Venn_720p.gif)
 
-## Story
-of Machine learning
+## Story of Machine learning
 
 Artificial intelligence started in the 1950s which is all about writing algorithms that mimic human thought process. Machine learning then came to write programs which identify data patterns without explicitly being programmed. Deep learning with the discovery of neural nets is the breakthrough that drove the AI boom and also complex machine learning applications such as language processing and image classification.
 
